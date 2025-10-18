@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Organisation des fichiers et des dossiers</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f6fa;
+            color: #2d3436;
+            margin: 40px ;
+        }
+        h1{
+            color: #e77889;
+            margin-bottom: 50px;
+        }
+        h2 {
+            color: #0984e3;
+        }
+        .section {
+            background-color: #ffffff;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-left: 5px solid #0984e3;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        h1{
+            text-align: center;
+        }
+        h3{
+            color: rgb(76, 197, 82);
+        }
+        ul {
+            margin-left: 20px;
+        }
+        code {
+            background-color: #dfe6e9;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+        .arbo {
+            font-family: monospace;
+            background-color: #f1f2f6;
+            padding: 15px;
+            border-radius: 5px;
+            white-space: pre;
+        }
+         .activity {
+      background-color: #ffffff;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 15px;
+      margin-bottom: 20px;}
+       .correction {
+      display: none;
+      margin-top: 10px;
+      background-color: #eef6f9;
+      border-left: 4px solid #3498db;
+      padding: 10px;
+    }
+    .show-button {
+      margin-top: 10px;
+      background-color: #3498db;
+      color: white;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .show-button:hover {
+      background-color: #2980b9;
+    }
+        .filigrane {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 5rem;
+  color: #e495a1; /* rose clair */
+  opacity: 0.15;
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+}
+    </style>
+</head>
+<body>
+      <div class="filigrane">Hamdaoui Fethia</div>
+     <h4>Professeur: Hamdaoui Fethia</h4>
+
+    <h1>🧩  Organisation des fichiers et dossiers
+</h1>
+
+    <div class="section">
+        <h2>1. Qu’est-ce qu’un fichier ?</h2>
+        <p>Un fichier est un document enregistré dans un ordinateur. Il est un élément qui contient des informations : texte, image, musique, vidéo, etc.</p>
+        <p>Chaque fichier a un <strong>nom</strong> et une <strong>extension</strong> (exemples : <code>.docx</code>, <code>.jpg</code>, <code>.mp3</code>).</p>
+    </div>
+
+    <div class="section">
+        <h2>2. Qu’est-ce qu’un dossier ?</h2>
+        <p> Un dossier est une "boîte" virtuelle, comme un classeur, qui permet de ranger plusieurs fichiers ou d’autres dossiers.</p>
+        <p>On l’utilise pour <strong>classer et organiser</strong> les documents dans l’ordinateur.</p>
+    </div>
+
+   
+
+    <div class="section">
+        <h2>3. Types de fichiers (extensions)</h2>
+        <ul>
+            <li><code>.docx</code> → Document texte (Word)</li>
+            <li><code>.jpg</code> ou <code>.png</code> → Image</li>
+            <li><code>.mp3</code> → Son ou musique</li>
+            <li><code>.mp4</code> → Vidéo</li>
+            <li><code>.pdf</code> → Document non modifiable</li>
+        </ul>
+    </div>
+ <div class="section">
+        <h2>4. L’arborescence des dossiers</h2>
+        <p>Les fichiers sont rangés dans des dossiers, qui peuvent eux-mêmes contenir d’autres dossiers. C’est ce qu’on appelle une <strong>arborescence</strong>.</p>
+        <div class="arbo">
+Ordinateur<br>
+└── Documents<br>
+  ├── École<br>
+  │   ├── Informatique<br>
+  │   └── Français<br>
+  └── Images
+  </div>
+ </div>
+
+    
+
+    
+
+    <div class="section">
+            <h2>🗂️5. Gestion des fichiers</h2>
+
+        <h2>a. 📁 Créer un dossier</h2>
+        <ul>
+            <li>Va sur le <strong>Bureau</strong> ou dans <strong>Documents</strong>.</li>
+            <li>Fais un <strong>clic droit</strong> avec la souris.</li>
+            <li>Choisis <strong>Nouveau > Dossier</strong>.</li>
+            <li>Donne un nom au dossier.  
+                <br>✅ Exemple : <code>Mes_devoirs</code>
+            </li>
+        </ul>
+
+    
+        <h2>b. 📄 Créer un fichier texte</h2>
+        <ul>
+            <li>Ouvre le dossier que tu viens de créer (double-clique).</li>
+            <li>Fais un <strong>clic droit</strong> dans le dossier vide.</li>
+            <li>Choisis <strong>Nouveau > Document texte</strong>.</li>
+            <li>Écris un nom pour ton fichier.  
+                <br>✅ Exemple : <code>devoir_francais.txt</code>
+            </li>
+            <li>Double-clique sur le fichier pour l’ouvrir et écrire dedans.</li>
+        </ul>
+
+        <h2>c. ✏️ Renommer un fichier</h2>
+        <ul>
+            <li>Fais un <strong>clic droit</strong> sur le fichier que tu veux renommer.</li>
+            <li>Choisis <strong>Renommer</strong>.</li>
+            <li>Écris un nouveau nom clair pour ton fichier.  
+                <br>✅ Exemple : <code>lecon_maths.txt</code>
+            </li>
+            <li>Appuie sur <strong>Entrée</strong> pour valider.</li>
+        </ul>
+
+   
+        <h2>d. 🗑️ Supprimer un dossier</h2>
+        <ul>
+            <li>Fais un <strong>clic droit</strong> sur le dossier que tu veux supprimer.</li>
+            <li>Choisis <strong>Supprimer</strong>.</li>
+            <li>Le dossier va aller dans la <strong>Corbeille</strong>.</li>
+            <li>Pour le supprimer définitivement, vide la Corbeille.</li>
+        </ul>
+
+        <h2>📝 Exercice pratique</h2>
+        <ol>
+            <li>Crée un dossier nommé <code>École</code>.</li>
+            <li>Dans ce dossier, crée trois sous-dossiers :
+                <ul>
+                    <li><code>Maths</code></li>
+                    <li><code>Français</code></li>
+                    <li><code>Sciences</code></li>
+                </ul>
+            </li>
+            <li>Dans chaque dossier, crée un fichier texte :
+                <ul>
+                    <li><code>lecon1.txt</code> dans <code>Maths</code></li>
+                    <li><code>lecture.txt</code> dans <code>Français</code></li>
+                    <li><code>experience.txt</code> dans <code>Sciences</code></li>
+                </ul>
+            </li>
+        </ol>
+    
+
+    <div class="section">
+        <h2>✅ Astuces</h2>
+        <ul>
+            <li>Utilise des noms <strong>clairs et simples</strong>.</li>
+            <li>Évite les <strong>espaces, accents ou caractères spéciaux</strong> dans les noms.</li>
+            
+
+      </ul>
+    </div>
+
+    
+    </div>
+
+    </div><br><br>
+            <a href="index.html"> Composants de l’ordinateur</a><br>
+
+        <a href="lecon2.html"> Le système d’exploitation</a><br>
+        <a href="lecon4.html"> Sécurité informatique de base</a><br>
+
+
+</body>
+</html>
